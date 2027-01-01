@@ -1,5 +1,7 @@
 # My Build of [st - the simple (suckless)](http://st.suckless.org/) terminal
 
+> **Archived:** This repository is archived because I no longer wish to use the ST terminal ever again. A better terminal is [WezTerm](https://github.com/wezterm/wezterm).
+
 ## v0.8.3
 
 [patches](http://st.suckless.org/patches/)
